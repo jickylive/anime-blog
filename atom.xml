@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>jicky huang</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://www.hxfund.cn/blog/</id>
+  <link href="https://www.hxfund.cn/blog/" rel="alternate"/>
+  <link href="https://www.hxfund.cn/blog/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, jicky huang</rights>
+  <subtitle>一个黄氏宗族历史记录网站</subtitle>
+  <title>黄氏家族寻根平台</title>
+  <updated>2026-12-04T21:51:07.906Z</updated>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="Hexo" scheme="https://www.hxfund.cn/blog/tags/Hexo/"/>
+    <category term="Quick Start" scheme="https://www.hxfund.cn/blog/tags/Quick-Start/"/>
+    <id>https://www.hxfund.cn/blog/2026/12/04/hello-world/</id>
+    <link href="https://www.hxfund.cn/blog/2026/12/04/hello-world/"/>
+    <published>2026-12-04T21:51:07.906Z</published>
+    <summary>
+      <![CDATA[<p>Welcome to <a class="link"   href="https://hexo.io/" >Hexo<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>! This is your very first post.]]>
+    </summary>
+    <title>Hello World</title>
+    <updated>2026-12-04T21:51:07.906Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <id>https://www.hxfund.cn/blog/2026/12/04/2025-10-02-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/12/04/2025-10-02-daily-news/"/>
+    <published>2026-12-04T21:51:07.881Z</published>
+    <summary>
+      <![CDATA[<h1 id="2025年10月2日热点新闻摘要"><a href="#2025年10月2日热点新闻摘要" class="headerlink" title="2025年10月2日热点新闻摘要"></a>2025年10月2日热点新闻摘要</h1><h2 id="今日要闻速览"><a href="#今日要闻速览" class="headerlink"]]>
+    </summary>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/12/03/2026-12-04-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/12/03/2026-12-04-daily-news/"/>
+    <published>2026-12-03T16:23:10.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="热点新闻摘要"><a href="#热点新闻摘要" class="headerlink" title="热点新闻摘要"></a>热点新闻摘要</h2><h3 id="1-中老铁路“开通这五年”见证幸福故事"><a href="#1-中老铁路“开通这五年”见证幸福故事" class="headerlink" title="1. 中老铁路“开通这五年”见证幸福故事"></a>1.]]>
+    </summary>
+    <title>今日热点新闻（2026-12-04）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/12/02/2026-12-02-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/12/02/2026-12-02-daily-news/"/>
+    <published>2026-12-02T12:20:22.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="1-中老铁路开通运营五周年"><a href="#1-中老铁路开通运营五周年" class="headerlink" title="1. 中老铁路开通运营五周年"></a>1.]]>
+    </summary>
+    <title>今日热点新闻（2026-12-02）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/12/01/2026-12-01-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/12/01/2026-12-01-daily-news/"/>
+    <published>2026-12-01T04:32:35.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="热点新闻摘要"><a href="#热点新闻摘要" class="headerlink"]]>
+    </summary>
+    <title>今日热点新闻（2026-12-01）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/29/2026-11-30-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/29/2026-11-30-daily-news/"/>
+    <published>2026-11-29T21:37:30.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="热点新闻摘要"><a href="#热点新闻摘要" class="headerlink"]]>
+    </summary>
+    <title>今日热点新闻（2026-11-30）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/28/2026-11-29-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/28/2026-11-29-daily-news/"/>
+    <published>2026-11-28T21:37:18.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="2026年11月29日热点新闻摘要"><a href="#2026年11月29日热点新闻摘要" class="headerlink" title="2026年11月29日热点新闻摘要"></a>2026年11月29日热点新闻摘要</h1><h3 id="1-人民网报道“习近平总书记关切事｜大河奔涌启新章”"><a]]>
+    </summary>
+    <title>今日热点新闻（2026-11-29）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/27/2026-11-28-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/27/2026-11-28-daily-news/"/>
+    <published>2026-11-27T22:33:54.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="热点新闻摘要"><a href="#热点新闻摘要" class="headerlink"]]>
+    </summary>
+    <title>今日热点新闻（2026-11-28）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/26/2026-11-27-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/26/2026-11-27-daily-news/"/>
+    <published>2026-11-26T22:53:07.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="热点新闻摘要"><a href="#热点新闻摘要" class="headerlink"]]>
+    </summary>
+    <title>今日热点新闻（2026-11-27）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/24/2026-11-25-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/24/2026-11-25-daily-news/"/>
+    <published>2026-11-24T23:26:06.000Z</published>
+    <summary>
+      <![CDATA[<ol>
+<li><p><strong>神舟二十四号航天员乘组出征仪式在酒泉举行</strong><br>新华网报道，神舟二十四号航天员乘组出征仪式在酒泉卫星发射中心举行。标题显示任务为神舟二十四号，仪式地点为酒泉卫星发射中心；材料未提供乘组名单、发射时间等细节，摘要不作补充。来源：新华网。</p>
+</li>
+<li><p><strong>王毅同英国外交大臣米利班德通电话</strong><br]]>
+    </summary>
+    <title>今日热点新闻（2026-11-25）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/24/2026-11-24-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/24/2026-11-24-daily-news/"/>
+    <published>2026-11-24T01:32:33.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="热点新闻摘要"><a href="#热点新闻摘要" class="headerlink" title="热点新闻摘要"></a>热点新闻摘要</h2><h3 id="1-巴基斯坦航天员将成首位到访中国“天宫”的外籍航天员"><a href="#1-巴基斯坦航天员将成首位到访中国“天宫”的外籍航天员" class="headerlink" title="1.]]>
+    </summary>
+    <title>今日热点新闻（2026-11-24）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/22/2026-11-23-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/22/2026-11-23-daily-news/"/>
+    <published>2026-11-22T20:37:48.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="习近平主席APEC深圳会议期间系列重要讲话引发全球热烈反响"><a href="#习近平主席APEC深圳会议期间系列重要讲话引发全球热烈反响" class="headerlink"]]>
+    </summary>
+    <title>今日热点新闻（2026-11-23）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/21/2026-11-22-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/21/2026-11-22-daily-news/"/>
+    <published>2026-11-21T20:26:08.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="2026-11-22-热点新闻摘要"><a href="#2026-11-22-热点新闻摘要" class="headerlink" title="2026-11-22 热点新闻摘要"></a>2026-11-22 热点新闻摘要</h1><h3 id="1-习近平会见新加坡总理黄循财"><a href="#1-习近平会见新加坡总理黄循财" class="headerlink"]]>
+    </summary>
+    <title>今日热点新闻（2026-11-22）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/20/2026-11-21-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/20/2026-11-21-daily-news/"/>
+    <published>2026-11-20T21:44:30.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="今日热点摘要"><a href="#今日热点摘要" class="headerlink"]]>
+    </summary>
+    <title>今日热点新闻（2026-11-21）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/19/2026-11-20-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/19/2026-11-20-daily-news/"/>
+    <published>2026-11-19T22:00:59.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="热点新闻摘要"><a href="#热点新闻摘要" class="headerlink" title="热点新闻摘要"></a>热点新闻摘要</h2><h3 id="1-美中俄峰会受关注，习近平会见特朗普"><a href="#1-美中俄峰会受关注，习近平会见特朗普" class="headerlink" title="1. 美中俄峰会受关注，习近平会见特朗普"></a>1.]]>
+    </summary>
+    <title>今日热点新闻（2026-11-20）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/18/2026-11-19-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/18/2026-11-19-daily-news/"/>
+    <published>2026-11-18T21:45:12.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="热点新闻摘要"><a href="#热点新闻摘要" class="headerlink"]]>
+    </summary>
+    <title>今日热点新闻（2026-11-19）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/17/2026-11-18-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/17/2026-11-18-daily-news/"/>
+    <published>2026-11-17T22:07:03.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="热点新闻摘要"><a href="#热点新闻摘要" class="headerlink" title="热点新闻摘要"></a>热点新闻摘要</h2><h3 id="1-APEC会议周：领导人非正式会议为何压轴？"><a href="#1-APEC会议周：领导人非正式会议为何压轴？" class="headerlink" title="1.]]>
+    </summary>
+    <title>今日热点新闻（2026-11-18）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/16/2026-11-17-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/16/2026-11-17-daily-news/"/>
+    <published>2026-11-16T23:15:57.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="习近平、特朗普与普京历史性会晤引关注"><a href="#习近平、特朗普与普京历史性会晤引关注" class="headerlink"]]>
+    </summary>
+    <title>今日热点新闻（2026-11-17）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/15/2026-11-16-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/15/2026-11-16-daily-news/"/>
+    <published>2026-11-15T19:38:38.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="热点新闻摘要"><a href="#热点新闻摘要" class="headerlink" title="热点新闻摘要"></a>热点新闻摘要</h2><h3 id="1-深圳APEC核心场馆“静待花开”-会场外围成打卡热点"><a href="#1-深圳APEC核心场馆“静待花开”-会场外围成打卡热点" class="headerlink" title="1.]]>
+    </summary>
+    <title>今日热点新闻（2026-11-16）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/14/2026-11-15-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/14/2026-11-15-daily-news/"/>
+    <published>2026-11-14T18:59:09.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="2026-11-15-热点新闻摘要"><a href="#2026-11-15-热点新闻摘要" class="headerlink" title="2026-11-15 热点新闻摘要"></a>2026-11-15 热点新闻摘要</h1><h3 id="1-习近平主席引领亚太大家庭扬帆前行"><a href="#1-习近平主席引领亚太大家庭扬帆前行"]]>
+    </summary>
+    <title>今日热点新闻（2026-11-15）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速递" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E9%80%92/"/>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2026/11/14/2026-11-14-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2026/11/14/2026-11-14-daily-news/"/>
+    <published>2026-11-14T11:44:58.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="5条热点新闻摘要"><a href="#5条热点新闻摘要" class="headerlink"]]>
+    </summary>
+    <title>今日热点新闻（2026-11-14）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="公告" scheme="https://www.hxfund.cn/blog/categories/%E5%85%AC%E5%91%8A/"/>
+    <category term="黄氏，家族，文化传承" scheme="https://www.hxfund.cn/blog/tags/%E9%BB%84%E6%B0%8F%EF%BC%8C%E5%AE%B6%E6%97%8F%EF%BC%8C%E6%96%87%E5%8C%96%E4%BC%A0%E6%89%BF/"/>
+    <id>https://www.hxfund.cn/blog/2026/03/08/welcome/</id>
+    <link href="https://www.hxfund.cn/blog/2026/03/08/welcome/"/>
+    <published>2026-03-08T09:45:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="欢迎来到黄氏寻宗博客"><a href="#欢迎来到黄氏寻宗博客" class="headerlink" title="欢迎来到黄氏寻宗博客"></a>欢迎来到黄氏寻宗博客</h1><p>这是一个致力于记录和传承黄氏宗族文化的平台。</p>
+<h2 id="网站宗旨"><a href="#网站宗旨" class="headerlink"]]>
+    </summary>
+    <title>欢迎来到黄氏寻宗博客</title>
+    <updated>2026-12-04T21:51:07.908Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="新闻速览" scheme="https://www.hxfund.cn/blog/categories/%E6%96%B0%E9%97%BB%E9%80%9F%E8%A7%88/"/>
+    <category term="新闻摘要" scheme="https://www.hxfund.cn/blog/tags/%E6%96%B0%E9%97%BB%E6%91%98%E8%A6%81/"/>
+    <category term="今日热点" scheme="https://www.hxfund.cn/blog/tags/%E4%BB%8A%E6%97%A5%E7%83%AD%E7%82%B9/"/>
+    <category term="2025年10月1日" scheme="https://www.hxfund.cn/blog/tags/2025%E5%B9%B410%E6%9C%881%E6%97%A5/"/>
+    <id>https://www.hxfund.cn/blog/2025/10/01/2025-10-01-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2025/10/01/2025-10-01-daily-news/"/>
+    <published>2025-10-01T00:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>您好！欢迎阅读2025年10月1日的今日热点新闻摘要。以下是为您精选的五条重要资讯，以及历史上的今天。</p>
+<h2 id="2025年10月1日热点新闻摘要"><a href="#2025年10月1日热点新闻摘要" class="headerlink"]]>
+    </summary>
+    <title>今日热点：2025年10月1日新闻速览</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2025/09/30/2025-09-30-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2025/09/30/2025-09-30-daily-news/"/>
+    <published>2025-09-30T15:17:29.000Z</published>
+    <summary>
+      <![CDATA[<div class="code-container" data-rel="Markdown"><figure class="iseeu highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span]]>
+    </summary>
+    <title>今日热点新闻（2025-09-30）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2025/09/29/2025-09-29-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2025/09/29/2025-09-29-daily-news/"/>
+    <published>2025-09-29T14:09:59.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="2025年9月29日热点新闻摘要"><a href="#2025年9月29日热点新闻摘要" class="headerlink" title="2025年9月29日热点新闻摘要"></a>2025年9月29日热点新闻摘要</h2><h3 id="1-全球AI伦理峰会达成里程碑式协议"><a href="#1-全球AI伦理峰会达成里程碑式协议" class="headerlink"]]>
+    </summary>
+    <title>今日热点新闻（2025-09-29）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2025/09/28/2025-09-28-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2025/09/28/2025-09-28-daily-news/"/>
+    <published>2025-09-28T14:03:47.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="2025年9月28日热点新闻摘要"><a href="#2025年9月28日热点新闻摘要" class="headerlink"]]>
+    </summary>
+    <title>今日热点新闻（2025-09-28）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2025/09/27/2025-09-27-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2025/09/27/2025-09-27-daily-news/"/>
+    <published>2025-09-27T13:52:00.000Z</published>
+    <summary>
+      <![CDATA[<div class="code-container" data-rel="Markdown"><figure class="iseeu highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span]]>
+    </summary>
+    <title>今日热点新闻（2025-09-27）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="giffgaff" scheme="https://www.hxfund.cn/blog/tags/giffgaff/"/>
+    <category term="UK" scheme="https://www.hxfund.cn/blog/tags/UK/"/>
+    <category term="SIM" scheme="https://www.hxfund.cn/blog/tags/SIM/"/>
+    <id>https://www.hxfund.cn/blog/2025/09/27/2025-09-27-giffgaff-sim-card-uk-guide/</id>
+    <link href="https://www.hxfund.cn/blog/2025/09/27/2025-09-27-giffgaff-sim-card-uk-guide/"/>
+    <published>2025-09-27T02:05:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="英国留学-旅游必备：免费领取giffgaff-SIM卡，畅享网络（内含£5奖励）"><a href="#英国留学-旅游必备：免费领取giffgaff-SIM卡，畅享网络（内含£5奖励）" class="headerlink" title="英国留学&#x2F;旅游必备：免费领取giffgaff]]>
+    </summary>
+    <title>英国留学/旅游必备：免费领取giffgaff SIM卡并获赠£5话费</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="Travel" scheme="https://www.hxfund.cn/blog/tags/Travel/"/>
+    <id>https://www.hxfund.cn/blog/2025/09/27/2025-09-27-eskimo-travel-without-roaming-fees/</id>
+    <link href="https://www.hxfund.cn/blog/2025/09/27/2025-09-27-eskimo-travel-without-roaming-fees/"/>
+    <published>2025-09-27T02:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>立即连接，旅行无漫游费，无需SIM卡和复杂设置。</p>
+<p>加入我，下载Eskimo应用，获取500MB免费数据，畅游80多个国家。通过必中刮奖卡可获得更多免费数据，最高可达300GB！</p>
+<p>👉 点击我的链接立即领取！<br><a class="link"   href="https://eskimo.travel/JH22935"]]>
+    </summary>
+    <title>Eskimo - 无漫游费旅行</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>jicky huang</name>
+    </author>
+    <category term="DailyNews" scheme="https://www.hxfund.cn/blog/tags/DailyNews/"/>
+    <category term="Automation" scheme="https://www.hxfund.cn/blog/tags/Automation/"/>
+    <id>https://www.hxfund.cn/blog/2025/09/26/2025-09-26-daily-news/</id>
+    <link href="https://www.hxfund.cn/blog/2025/09/26/2025-09-26-daily-news/"/>
+    <published>2025-09-26T15:41:49.000Z</published>
+    <summary>
+      <![CDATA[<div class="code-container" data-rel="Markdown"><figure class="iseeu highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span]]>
+    </summary>
+    <title>今日热点新闻（2025-09-26）</title>
+    <updated>2026-12-04T21:51:07.881Z</updated>
+  </entry>
+</feed>
